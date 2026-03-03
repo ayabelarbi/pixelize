@@ -1,8 +1,8 @@
 {
-    "slug": "my-cool-app",
+    "slug": "pixelize",
     "name": "My Cool App",
     "logo": "https://example.com/logo.svg",
-    "url": "https://example.com/app/",
+    "url": "https://extraordinary-smakager-566785.netlify.app/miniappDemo/",
     "description": "One or two sentences describing what the app does.",
     "tags": ["defi", "tokens"]
   }
