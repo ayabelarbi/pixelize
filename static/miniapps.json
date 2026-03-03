@@ -1,0 +1,8 @@
+{
+    "slug": "my-cool-app",
+    "name": "My Cool App",
+    "logo": "https://example.com/logo.svg",
+    "url": "https://example.com/app/",
+    "description": "One or two sentences describing what the app does.",
+    "tags": ["defi", "tokens"]
+  }

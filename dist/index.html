@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixelize - Mint Your Avatar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="/miniappDemo/assets/main-BDnnYt2k.js"></script>
+  <link rel="stylesheet" crossorigin href="/miniappDemo/assets/main-Dq-lJmA2.css">
+</head>
+<body>
+    <button type="button" class="top-reset-btn" id="topResetBtn">Reset</button>
+
+    <div id="app" class="game-container">
+        <div class="top-header">
+            <h1 class="app-title">Mine the artwork</h1>
+        </div>
+
+        <div id="gameView">
+            <div class="stats" id="stats">
+                <span>💰 <b id="crcBalance">--</b> CRC</span>
+                <span>⛏️ <b id="minedCount">0</b> left</span>
+                <span>🖼️ <b id="progress">0</b>% revealed</span>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <div class="canvas-wrapper" id="canvasWrapper">
+                <canvas id="gameCanvas" width="16" height="16"></canvas>
+                <div class="overlay" id="overlay">
+                    <span class="overlay-hint">Buy pixels to start mining ↓</span>
+                </div>
+                <div class="mine-badge" id="mineBadge">Click to mine!</div>
+            </div>
+
+            <div class="canvas-title">Buy pixels &mdash; 1 CRC for full artwork</div>
+
+            <div class="buy-section">
+                <div class="buy-buttons" id="buyButtons"></div>
+                <div id="mineInfo"></div>
+            </div>
+        </div>
+
+        <div id="winView">
+            <div class="win-screen">
+                <div class="reveal-wrapper">
+                    <canvas id="revealCanvas" width="16" height="16"></canvas>
+                </div>
+                <div class="image-title">
+                    <div class="masterpiece-label">Masterpiece Uncovered</div>
+                    <div class="image-title-text" id="imageTitle">The Starry Night, Vincent van Gogh, 1889</div>
+                    <button class="save-btn" id="saveBtn">Save Image</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="confettiContainer" class="confetti"></div>
+
+</body>
+</html>
